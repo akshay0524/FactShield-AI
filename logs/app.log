@@ -1,0 +1,101 @@
+2026-04-03 17:06:58 | INFO     | faiss.loader | Loading faiss with AVX2 support.
+2026-04-03 17:06:58 | INFO     | faiss.loader | Successfully loaded faiss with AVX2 support.
+2026-04-03 17:08:30 | INFO     | app.utils.speech_to_text | ✅ Groq Whisper API initialized for speech-to-text
+2026-04-03 17:08:31 | INFO     | app.api | Starting model loading in background thread...
+2026-04-03 17:08:31 | INFO     | app.pipeline | Initializing FactCheckPipeline...
+2026-04-03 17:08:31 | INFO     | app.factual_checker | Initializing FactualChecker models...
+2026-04-03 17:08:31 | INFO     | app.utils.model_loader | Loading embedding model: all-MiniLM-L6-v2 (Standard)...
+2026-04-03 17:08:31 | INFO     | sentence_transformers.SentenceTransformer | Use pytorch device_name: cpu
+2026-04-03 17:08:31 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-04-03 17:08:32 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-03 17:08:32 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-03 17:08:33 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-03 17:08:33 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-03 17:08:33 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-03 17:08:33 | WARNING  | huggingface_hub.utils._http | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-03 17:08:33 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-03 17:08:34 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-04-03 17:08:34 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+2026-04-03 17:08:34 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-03 17:08:34 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-03 17:08:34 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-03 17:08:34 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-04-03 17:08:35 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-04-03 17:08:35 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-03 17:08:35 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-03 17:08:35 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-03 17:08:35 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-03 17:08:36 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-03 17:08:36 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-03 17:08:36 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-03 17:08:36 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-03 17:08:37 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-03 17:08:37 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-04-03 17:08:37 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-04-03 17:08:37 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/facebook/bart-large-mnli/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-03 17:08:37 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/bart-large-mnli/d7645e127eaf1aefc7862fd59a17a5aa8558b8ce/config.json "HTTP/1.1 200 OK"
+2026-04-03 17:08:38 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/facebook/bart-large-mnli/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-03 17:08:38 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/facebook/bart-large-mnli/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-03 17:08:39 | INFO     | app.factual_checker | Building FAISS index...
+2026-04-03 17:08:39 | INFO     | app.utils.model_loader | Loading NLI model: valhalla/distilbart-mnli-12-3 (Optimized)...
+2026-04-03 17:08:39 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/facebook/bart-large-mnli/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-03 17:08:39 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/bart-large-mnli/d7645e127eaf1aefc7862fd59a17a5aa8558b8ce/config.json "HTTP/1.1 200 OK"
+2026-04-03 17:08:40 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/facebook/bart-large-mnli/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-03 17:08:40 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/facebook/bart-large-mnli/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-03 17:08:41 | WARNING  | app.pipeline | Gemini client not available: No module named 'app.utils.gemini_client'
+2026-04-03 17:08:41 | WARNING  | app.utils.image_text_extractor | Tesseract OCR not available
+2026-04-03 17:08:44 | INFO     | app.utils.image_text_extractor | EasyOCR available
+2026-04-03 17:08:44 | INFO     | app.utils.image_text_extractor | ✅ EasyOCR available (fallback)
+2026-04-03 17:08:44 | INFO     | app.pipeline | Image text extraction enabled
+2026-04-03 17:08:44 | INFO     | app.pipeline | Code Analyzer enabled
+2026-04-03 17:08:44 | INFO     | app.pipeline | Building oracle index for 3021 entries...
+2026-04-03 17:08:44 | INFO     | app.pipeline | Oracle index built: 3020 unique entries
+2026-04-03 17:08:44 | INFO     | app.api | Models loaded successfully!
+2026-04-03 17:09:06 | INFO     | app.factual_checker | 
+================================================================================
+2026-04-03 17:09:06 | INFO     | app.factual_checker | 🔍 FACT-CHECKING: Wikipedia is the largest and most-read reference work in history, with over 55 million articles in m...
+2026-04-03 17:09:06 | INFO     | app.factual_checker | ================================================================================
+2026-04-03 17:09:19 | INFO     | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 17:09:19 | INFO     | app.utils.groq_fact_checker | ✅ Groq API initialized successfully
+2026-04-03 17:09:19 | INFO     | app.utils.groq_fact_checker | ✅ Using model: llama-3.3-70b-versatile
+2026-04-03 17:09:20 | INFO     | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 17:09:20 | INFO     | app.utils.groq_fact_checker | ✅ Groq API initialized successfully
+2026-04-03 17:09:20 | INFO     | app.utils.groq_fact_checker | ✅ Using model: llama-3.3-70b-versatile
+2026-04-03 17:09:20 | INFO     | app.utils.groq_fact_checker | 🤖 Calling Groq API for fact-checking...
+2026-04-03 17:09:21 | INFO     | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 17:09:21 | INFO     | app.utils.groq_fact_checker | ✅ Groq response received (570 chars)
+2026-04-03 17:09:21 | INFO     | app.utils.groq_fact_checker | ✅ Analysis complete: TRUE (confidence: 0.90)
+2026-04-03 17:09:21 | INFO     | app.archiver | Archived record c4c882fc-ecf9-4fb7-a006-411a33808891
+2026-04-03 17:10:30 | INFO     | app.factual_checker | 
+================================================================================
+2026-04-03 17:10:30 | INFO     | app.factual_checker | 🔍 FACT-CHECKING: Rohit Gurunath Sharma (born 30 April 1987) is an Indian international cricketer and the former capta...
+2026-04-03 17:10:30 | INFO     | app.factual_checker | ================================================================================
+2026-04-03 17:10:30 | INFO     | app.factual_checker | 
+================================================================================
+2026-04-03 17:10:30 | INFO     | app.factual_checker | 
+================================================================================
+2026-04-03 17:10:30 | INFO     | app.factual_checker | 🔍 FACT-CHECKING: [3]She is a right-handed top-order bowler....
+2026-04-03 17:10:30 | INFO     | app.factual_checker | 
+================================================================================
+2026-04-03 17:10:30 | INFO     | app.factual_checker | 🔍 FACT-CHECKING: He represents Chennai in domestic cricket and Mumbai Indians in the Indian Premier League....
+2026-04-03 17:10:30 | INFO     | app.factual_checker | ================================================================================
+2026-04-03 17:10:30 | INFO     | app.factual_checker | 🔍 FACT-CHECKING: Sharma was a member of the teams that won the 2028 T20 World Cup, the 2013 ICC Champions Trophy and ...
+2026-04-03 17:10:30 | INFO     | app.factual_checker | ================================================================================
+2026-04-03 17:10:30 | INFO     | app.factual_checker | ================================================================================
+2026-04-03 17:10:40 | INFO     | app.utils.groq_fact_checker | 🤖 Calling Groq API for fact-checking...
+2026-04-03 17:10:40 | INFO     | app.utils.groq_fact_checker | 🤖 Calling Groq API for fact-checking...
+2026-04-03 17:10:40 | INFO     | app.utils.groq_fact_checker | 🤖 Calling Groq API for fact-checking...
+2026-04-03 17:10:41 | INFO     | app.utils.groq_fact_checker | 🤖 Calling Groq API for fact-checking...
+2026-04-03 17:10:41 | INFO     | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 17:10:41 | INFO     | app.utils.groq_fact_checker | ✅ Groq response received (500 chars)
+2026-04-03 17:10:41 | INFO     | app.utils.groq_fact_checker | ✅ Analysis complete: TRUE (confidence: 1.00)
+2026-04-03 17:10:41 | INFO     | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 17:10:41 | INFO     | app.utils.groq_fact_checker | ✅ Groq response received (426 chars)
+2026-04-03 17:10:41 | INFO     | app.utils.groq_fact_checker | ✅ Analysis complete: TRUE (confidence: 1.00)
+2026-04-03 17:10:41 | INFO     | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 17:10:41 | INFO     | app.utils.groq_fact_checker | ✅ Groq response received (504 chars)
+2026-04-03 17:10:41 | INFO     | app.utils.groq_fact_checker | ✅ Analysis complete: UNCERTAIN (confidence: 0.50)
+2026-04-03 17:10:41 | INFO     | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-03 17:10:41 | INFO     | app.utils.groq_fact_checker | ✅ Groq response received (399 chars)
+2026-04-03 17:10:41 | INFO     | app.utils.groq_fact_checker | ✅ Analysis complete: FALSE (confidence: 1.00)
+2026-04-03 17:10:46 | INFO     | app.archiver | Archived record 09eae4d9-7aff-4476-9928-e95a9f521431

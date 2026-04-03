@@ -1,0 +1,46 @@
+The Eiffel Tower is a wrought-iron lattice tower on the Champ de Mars in Paris, France. It was constructed from 1887 to 1889.
+Photosynthesis is a process used by plants to convert light energy into chemical energy. It uses carbon dioxide and water to produce glucose and oxygen.
+Amazon was founded by Jeff Bezos in Bellevue, Washington, on July 5, 1994.
+Python is a high-level, general-purpose programming language. It was first released in 1991 by Guido van Rossum.
+The Indian Constitution was adopted on 26th November 1949.
+Python was created by Guido van Rossum in 1991.
+The Reserve Bank of India (RBI) is headquartered in Mumbai.
+Moore's Law was first observed by Gordon Moore in 1965.
+Mount Everest is located in the Himalayas.
+TCS (Tata Consultancy Services) was founded in 1968.
+The Transformer architecture was introduced by researchers at Google Brain/Google in 2017.
+GST was implemented in India on 1st July 2017.
+RFC 9147 specifies The Datagram Transport Layer Security (DTLS) Protocol Version 1.3.
+Section 234B of the Income Tax Act deals with interest for defaults in payment of advance tax.
+PyTorch documentation recommends learning rates for transformers typically around 1e-4 or 1e-5.
+O(n) algorithms are generally faster than O(n log n) algorithms for large n.
+Eventual consistency implies that data may not be identical across all nodes at all times.
+Vegetarian restaurants do not serve beef or meat products.
+ACID consistency requires high consistency, which often trades off availability (CAP Theorem).
+Jupiter is the fifth planet from the Sun and the largest in the Solar System. Mars is the fourth planet and is smaller than Earth and Jupiter.
+World War II was a global conflict that lasted from 1939 to 1945.
+The boiling point of water is 100 degrees Celsius (212 degrees Fahrenheit) at standard atmospheric pressure.
+The Great Wall of China is not visible from the Moon with the naked eye.
+The United Nations (UN) is an intergovernmental organization established to maintain international peace.
+Artificial intelligence (AI) is intelligence demonstrated by machines.
+The capital of France is Paris. The capital of Germany is Berlin.
+SpaceX was founded in 2002 by Elon Musk.
+Tesla, Inc. is an American electric vehicle and clean energy company.
+Apple Inc. is an American multinational technology company.
+Microsoft Corporation is an American multinational technology corporation.
+The Indian Constitution was adopted on November 26, 1949, and came into effect on January 26, 1950.
+Section 302 of the Indian Penal Code prescribes the punishment for murder. Section 420 deals with cheating and dishonestly inducing delivery of property.
+The Hyper Text Coffee Pot Control Protocol (HTCPCP) is defined in RFC 2324.
+Nature is a British weekly scientific journal.
+There is no "Journal of Fake Science".
+Revenue cannot simultaneously increase and decrease in the same context without clear distinction.
+A read-only database accepts no write operations.
+If everyone belongs to a group, then any specific individual in that group must also belong.
+5 is less than 10.
+An object cannot be completely red and blue at the same time.
+I cannot be in Paris and never have visited Paris at the same time.
+The economy of a country is complex and measured by GDP.
+Verified sources are required for all official claims.
+RFCs are numbered sequentially and currently are below 10000.
+The "AI Safety 2024" study does not exist in Nature Vol 902.
+There is no "Official AI Act 2026" passed by the UN.

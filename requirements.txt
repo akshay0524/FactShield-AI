@@ -1,0 +1,50 @@
+# Production OCR System - Requirements
+# Tested and verified compatible versions
+
+# Core API & UI
+fastapi>=0.104.0
+uvicorn>=0.24.0
+streamlit>=1.28.0
+python-multipart>=0.0.6
+
+# ML & NLP Models
+transformers>=4.35.0
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4
+torch>=2.1.0
+nltk>=3.8.1
+
+# OCR Stack (Primary Dependencies)
+easyocr>=1.7.1
+opencv-python>=4.8.1.78
+opencv-contrib-python>=4.8.1.78
+
+# OCR Fallbacks
+pytesseract>=0.3.10
+
+# Image Processing
+Pillow>=10.1.0
+numpy>=1.24.3
+
+# Environment & Configuration
+python-dotenv>=1.0.0
+
+# External APIs & Search
+groq>=0.4.0
+wikipedia>=1.4.0
+duckduckgo-search>=3.9.0
+requests>=2.31.0
+openai-whisper>=20231117
+sounddevice>=0.4.6
+soundfile>=0.12.1
+pydub>=0.25.1
+audio-recorder-streamlit>=0.0.8
+scipy>=1.11.0
+
+# Data Processing
+pandas>=2.1.0
+scikit-learn>=1.3.0
+
+# Utilities
+tqdm>=4.66.0
+shapely>=2.0.0

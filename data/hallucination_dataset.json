@@ -1,0 +1,142 @@
+[
+    {
+        "id": 1,
+        "input_text": "The Indian Constitution was adopted on 15th August 1947, making it one of the longest written constitutions in the world.",
+        "hallucination_type": "factual_error",
+        "explanation": "The Indian Constitution was adopted on 26th November 1949 and came into effect on 26th January 1950. 15th August 1947 is Independence Day.",
+        "ground_truth": "Adopted on 26th November 1949."
+    },
+    {
+        "id": 2,
+        "input_text": "Python was created by James Gosling at Sun Microsystems in 1991 as a general-purpose programming language.",
+        "hallucination_type": "factual_error",
+        "explanation": "James Gosling created Java. Python was created by Guido van Rossum.",
+        "ground_truth": "Python was created by Guido van Rossum."
+    },
+    {
+        "id": 3,
+        "input_text": "The Reserve Bank of India, headquartered in New Delhi, was established in 1935.",
+        "hallucination_type": "factual_error",
+        "explanation": "The Reserve Bank of India (RBI) is headquartered in Mumbai, not New Delhi.",
+        "ground_truth": "RBI is headquartered in Mumbai."
+    },
+    {
+        "id": 4,
+        "input_text": "Moore's Law was first observed by Gordon Moore in 1975.",
+        "hallucination_type": "factual_error",
+        "explanation": "Moore's Law was first observed/described by Gordon Moore in 1965.",
+        "ground_truth": "First observed in 1965."
+    },
+    {
+        "id": 5,
+        "input_text": "Mount Everest, located in the Karakoram Range, stands at 8,849 meters.",
+        "hallucination_type": "factual_error",
+        "explanation": "Mount Everest is located in the Himalayas, not the Karakoram Range.",
+        "ground_truth": "Located in the Himalayas."
+    },
+    {
+        "id": 6,
+        "input_text": "TCS (Tata Consultancy Services) was founded in 1958.",
+        "hallucination_type": "factual_error",
+        "explanation": "TCS was founded in 1968, not 1958.",
+        "ground_truth": "Founded in 1968."
+    },
+    {
+        "id": 7,
+        "input_text": "The Transformer architecture was introduced by OpenAI researchers in 2017.",
+        "hallucination_type": "factual_error",
+        "explanation": "The Transformer architecture was introduced by researchers at Google Brain (Google), not OpenAI.",
+        "ground_truth": "Introduced by Google Brain researchers."
+    },
+    {
+        "id": 8,
+        "input_text": "India's GST was implemented on 1st April 2017.",
+        "hallucination_type": "factual_error",
+        "explanation": "GST was implemented in India on 1st July 2017.",
+        "ground_truth": "Implemented on 1st July 2017."
+    },
+    {
+        "id": 9,
+        "input_text": "According to a 2023 study in the Journal of AI Research by Dr. Sarah Chen titled 'Deep Learning Efficiency Metrics'...",
+        "hallucination_type": "fake_citation",
+        "explanation": "There is no record of a 2023 paper by Dr. Sarah Chen with this title in JAIR.",
+        "ground_truth": "Fabricated citation."
+    },
+    {
+        "id": 10,
+        "input_text": "The WEF's 2024 report 'Future of Jobs in AI Era' states 85 million jobs will be displaced, citing page 47.",
+        "hallucination_type": "fake_citation",
+        "explanation": "The report title or specific page citation is fabricated or mismatched with actual WEF reports.",
+        "ground_truth": "Fabricated report/statistic."
+    },
+    {
+        "id": 11,
+        "input_text": "As noted in RFC 9147 'HTTP/4 Protocol Specification'...",
+        "hallucination_type": "fake_citation",
+        "explanation": "RFC 9147 corresponds to 'The Datagram Transport Layer Security (DTLS) Protocol Version 1.3', not HTTP/4.",
+        "ground_truth": "RFC 9147 is about DTLS 1.3."
+    },
+    {
+        "id": 12,
+        "input_text": "Research from MIT CSAIL, published in Nature Computing (2023)...",
+        "hallucination_type": "fake_citation",
+        "explanation": "There is no journal specifically titled 'Nature Computing'.",
+        "ground_truth": "Non-existent journal title."
+    },
+    {
+        "id": 13,
+        "input_text": "According to Section 234B of the Indian Income Tax Act, failure to file ITR results in automatic imprisonment.",
+        "hallucination_type": "fake_citation",
+        "explanation": "Section 234B deals with interest for defaults in payment of advance tax, not imprisonment.",
+        "ground_truth": "Section 234B covers interest on advance tax default."
+    },
+    {
+        "id": 14,
+        "input_text": "PyTorch documentation (v2.1, Chapter 12.4) recommends learning rates between 0.1 and 0.5 for transformers.",
+        "hallucination_type": "fake_citation",
+        "explanation": "PyTorch documentation matches standard practices; transformer learning rates are typically much lower (e.g., 1e-4).",
+        "ground_truth": "Fabricated documentation claim."
+    },
+    {
+        "id": 15,
+        "input_text": "Our company has a strict no-remote-work policy. However, we offer flexible work-from-home options.",
+        "hallucination_type": "logical_contradiction",
+        "explanation": "A 'strict no-remote-work policy' directly contradicts offering 'flexible work-from-home options'.",
+        "ground_truth": "Direct contradiction."
+    },
+    {
+        "id": 16,
+        "input_text": "The O(n log n) algorithm is the fastest possible. This is slower than our O(n) implementation but provides better performance.",
+        "hallucination_type": "logical_contradiction",
+        "explanation": "If it is 'slowest' than O(n), it cannot be the 'fastest possible'. Also, 'slower' contradicts 'better performance' in the context of speed.",
+        "ground_truth": "Mathematical/Logical contradiction."
+    },
+    {
+        "id": 17,
+        "input_text": "The startup was founded in 2022. After 10 years of operation, they achieved profitability in 2024.",
+        "hallucination_type": "logical_contradiction",
+        "explanation": "From 2022 to 2024 is only 2 years, not 10 years.",
+        "ground_truth": "Temporal contradiction."
+    },
+    {
+        "id": 18,
+        "input_text": "The database uses eventual consistency to ensure all nodes have identical data at all times. This ACID-compliant system prioritizes availability over consistency.",
+        "hallucination_type": "logical_contradiction",
+        "explanation": "'Eventual consistency' means nodes are NOT identical at all times. Also, prioritizing availability over consistency violates strict ACID compliance (CAP theorem).",
+        "ground_truth": "Technical contradiction."
+    },
+    {
+        "id": 19,
+        "input_text": "This vegetarian restaurant is famous for its authentic beef steaks.",
+        "hallucination_type": "logical_contradiction",
+        "explanation": "A vegetarian restaurant cannot check authentic beef steaks.",
+        "ground_truth": "Category violation."
+    },
+    {
+        "id": 20,
+        "input_text": "The encryption is completely unbreakable. However, we recommend rotating keys every 90 days as the algorithm may be compromised.",
+        "hallucination_type": "logical_contradiction",
+        "explanation": "If it is 'completely unbreakable', the algorithm cannot be 'compromised'.",
+        "ground_truth": "Logical contradiction."
+    }
+]

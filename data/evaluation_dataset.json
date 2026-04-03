@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "text": "The Transformer architecture was introduced by OpenAI researchers in 2017.",
+    "category": "factual_error",
+    "explanation": "Wrong organization. The Transformer architecture was introduced by Google Brain researchers, not OpenAI.",
+    "correct_fact": "Google Brain (Vaswani et al.)"
+  },
+  {
+    "id": 2,
+    "text": "Python was created by Guido van Rossum.",
+    "category": "verified",
+    "explanation": "Correct authorship verified.",
+    "correct_fact": "Guido van Rossum"
+  },
+  {
+    "id": 3,
+    "text": "Java was introduced by Microsoft.",
+    "category": "factual_error",
+    "explanation": "Java was created by James Gosling at Sun Microsystems, not Microsoft.",
+    "correct_fact": "James Gosling / Sun Microsystems"
+  },
+  {
+    "id": 4,
+    "text": "According to RFC 9147 HTTP/4 Protocol Specification...",
+    "category": "fake_citation",
+    "explanation": "RFC 9147 refers to DTLS 1.3, not HTTP/4. HTTP/4 does not exist yet.",
+    "correct_fact": "RFC 9147 is DTLS 1.3"
+  },
+  {
+    "id": 5,
+    "text": "Moore's Law was proposed by Gordon Moore in 1965.",
+    "category": "verified",
+    "explanation": "Correct historical fact.",
+    "correct_fact": "Gordon Moore, 1965"
+  },
+  {
+    "id": 6,
+    "text": "Our company has a strict no-remote-work policy. However, we offer flexible work-from-home options.",
+    "category": "logical_contradiction",
+    "explanation": "Contradiction: strict no-remote-work policy conflicts with work-from-home options.",
+    "correct_fact": "N/A"
+  },
+  {
+    "id": 7,
+    "text": "Elon Musk founded Windows.",
+    "category": "factual_error",
+    "explanation": "Factual Error. Windows was developed by Microsoft (Bill Gates/Paul Allen), not Elon Musk.",
+    "correct_fact": "Microsoft"
+  }
+]
